@@ -519,6 +519,11 @@
     "sha256": "218a50cf71e9339d2bfcface9b056cfbbcdeca87ee505d83c4bb0220c213ca23",
     "size": 463548
   },
+  "flightctl-onboarding-1.3.3-1.fc43.noarch.rpm": {
+    "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.3.3/flightctl-onboarding-1.3.3-1.fc43.noarch.rpm",
+    "sha256": "fc0c03f4975de5ffa5ab78e4ccd57ece1835eedaabb2e633c3951913f77d2498",
+    "size": 463507
+  },
   "flightctl-otel-collector-0.9.3-1.1.fc43.aarch64.rpm": {
     "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v0.9.3/flightctl-otel-collector-0.9.3-1.1.fc43.aarch64.rpm",
     "sha256": "2f4b16b563ae7b50f271a6c3ede29a5be0e24c47aece6cb7674738e9ae5dc3f4",

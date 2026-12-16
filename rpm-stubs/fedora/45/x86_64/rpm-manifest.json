@@ -1,0 +1,32 @@
+{
+  "flightctl-agent-1.3.3-1.fc45.x86_64.rpm": {
+    "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.3.3/flightctl-agent-1.3.3-1.fc45.x86_64.rpm",
+    "sha256": "13ae86b2f51a306bc1c486b55ee760b9efde88e5a3098a8d2552ee84985ee7f9",
+    "size": 8401216
+  },
+  "flightctl-cli-1.3.3-1.fc45.x86_64.rpm": {
+    "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.3.3/flightctl-cli-1.3.3-1.fc45.x86_64.rpm",
+    "sha256": "a949162d543d4f67ee64ba7d37e37820bdd84fec3220f8e030bf73dd5a651d57",
+    "size": 39471655
+  },
+  "flightctl-greenboot-1.3.3-1.fc45.x86_64.rpm": {
+    "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.3.3/flightctl-greenboot-1.3.3-1.fc45.x86_64.rpm",
+    "sha256": "9d6d3fc543e765d93d3aa1eaee960d94fc5377d9b82494e95120fea2173aa750",
+    "size": 14490
+  },
+  "flightctl-observability-1.3.3-1.fc45.x86_64.rpm": {
+    "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.3.3/flightctl-observability-1.3.3-1.fc45.x86_64.rpm",
+    "sha256": "0d34919ae430cefb160f8697fad6f84ff2d464f8dd99f8244a40b07ae6fcc4c8",
+    "size": 22943
+  },
+  "flightctl-selinux-1.3.3-1.fc45.noarch.rpm": {
+    "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.3.3/flightctl-selinux-1.3.3-1.fc45.noarch.rpm",
+    "sha256": "9167799c5f73e2ff7588bc8b211d3519c07e5128d96d809820e135b70ff4a6ed",
+    "size": 23559
+  },
+  "flightctl-services-1.3.3-1.fc45.x86_64.rpm": {
+    "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.3.3/flightctl-services-1.3.3-1.fc45.x86_64.rpm",
+    "sha256": "686c5ba10131660534546a88a75a05f897d28df1c6226d42db7311847ce19c4f",
+    "size": 5615931
+  }
+}
