@@ -219,6 +219,11 @@
     "sha256": "b9c6b553aec2586eba3b1bf2d590410a1c9a309ecbe87d87eb8da68750be54de",
     "size": 8003426
   },
+  "flightctl-agent-1.4.2-1.el10.aarch64.rpm": {
+    "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.4.2/flightctl-agent-1.4.2-1.el10.aarch64.rpm",
+    "sha256": "a2ad21c5849cc394441cbc4ef9ddb2a48e1fa559228ff4c1c9ae602fa2836e41",
+    "size": 8012403
+  },
   "flightctl-catalog-collector-1.4.0-1.el10.aarch64.rpm": {
     "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.4.0/flightctl-catalog-collector-1.4.0-1.el10.aarch64.rpm",
     "sha256": "f698bd232898e9d120eb3dedcd8c7ff5b457aff4fc357bcacd6944c4a0e1d3b4",
@@ -253,6 +258,11 @@
     "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.4.1-rc1/flightctl-catalog-collector-1.4.1.rc1-1.el10.aarch64.rpm",
     "sha256": "7e583dd13b24479ec90c81701067f289a805b4356e463a5de379133c32cc63a7",
     "size": 16360
+  },
+  "flightctl-catalog-collector-1.4.2-1.el10.aarch64.rpm": {
+    "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.4.2/flightctl-catalog-collector-1.4.2-1.el10.aarch64.rpm",
+    "sha256": "650ab6c691af70a2da1ba8174529a44868e796f728558918b7bd34f3703d9ee2",
+    "size": 16300
   },
   "flightctl-cli-0.10.0-1.el10.aarch64.rpm": {
     "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v0.10.0/flightctl-cli-0.10.0-1.el10.aarch64.rpm",
@@ -474,6 +484,11 @@
     "sha256": "7e80d5776694f192d048b21d3be7d9971d0144251d09795a5704bb4a08b0f5c0",
     "size": 35157075
   },
+  "flightctl-cli-1.4.2-1.el10.aarch64.rpm": {
+    "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.4.2/flightctl-cli-1.4.2-1.el10.aarch64.rpm",
+    "sha256": "d2ba6eb347fd862e88d0802ad3b458d85dc8191f097136f095600ba0e6518daa",
+    "size": 35197826
+  },
   "flightctl-greenboot-1.3.0-1.el10.aarch64.rpm": {
     "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.3.0/flightctl-greenboot-1.3.0-1.el10.aarch64.rpm",
     "sha256": "d6311fe6f12cbbadf20d2ea0b94cddc98f1b100ce9685cfa12ceec0993a39114",
@@ -558,6 +573,11 @@
     "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.4.1-rc1/flightctl-greenboot-1.4.1.rc1-1.el10.aarch64.rpm",
     "sha256": "f4c6be168749381a5f17411b3cc94d5b8ffae5941ead71dd09f6b5d47dbc59e2",
     "size": 14494
+  },
+  "flightctl-greenboot-1.4.2-1.el10.aarch64.rpm": {
+    "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.4.2/flightctl-greenboot-1.4.2-1.el10.aarch64.rpm",
+    "sha256": "85106ca606e9bfcd5b518e5405ac1095498b2b705c874bf8bbb976e9dd232ecb",
+    "size": 14426
   },
   "flightctl-observability-0.10.0-1.el10.aarch64.rpm": {
     "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v0.10.0/flightctl-observability-0.10.0-1.el10.aarch64.rpm",
@@ -779,6 +799,11 @@
     "sha256": "735df98d001ca322876b07f36dd10e766a5b9f2d96e4a7e2f6998f33412a87aa",
     "size": 23065
   },
+  "flightctl-observability-1.4.2-1.el10.aarch64.rpm": {
+    "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.4.2/flightctl-observability-1.4.2-1.el10.aarch64.rpm",
+    "sha256": "3d3c8b8f9af9dd596ad6021be74485bea1cb59ee421c2fbeebcf45030f582c5a",
+    "size": 22988
+  },
   "flightctl-onboarding-1.3.0-1.el10.noarch.rpm": {
     "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.3.0/flightctl-onboarding-1.3.0-1.el10.noarch.rpm",
     "sha256": "d3bc71e62a04b295af1f0f56844c62e3eb7c628d214d89fe835430a95ef51727",
@@ -858,6 +883,11 @@
     "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.4.1-rc1/flightctl-onboarding-1.4.1.rc1-1.el10.noarch.rpm",
     "sha256": "8687b58c39c71466fd88f9e16afe6958b6eec010e08943dd011719083437bc0e",
     "size": 463318
+  },
+  "flightctl-onboarding-1.4.2-1.el10.noarch.rpm": {
+    "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.4.2/flightctl-onboarding-1.4.2-1.el10.noarch.rpm",
+    "sha256": "aa072eafb9e5dacfcd1547c562d860a0917b54abed1acdd570380b97d6803aab",
+    "size": 463264
   },
   "flightctl-selinux-0.10.0-1.el10.noarch.rpm": {
     "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v0.10.0/flightctl-selinux-0.10.0-1.el10.noarch.rpm",
@@ -1079,6 +1109,11 @@
     "sha256": "f28997185f4249c0ec000581e072d0589d27c32c63582503c54de2952baeba2b",
     "size": 23371
   },
+  "flightctl-selinux-1.4.2-1.el10.noarch.rpm": {
+    "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.4.2/flightctl-selinux-1.4.2-1.el10.noarch.rpm",
+    "sha256": "caea59af7ef769b4c429db301dc4443e09882ef5408217a7beda82a2e9576e4f",
+    "size": 23311
+  },
   "flightctl-services-0.10.0-1.el10.aarch64.rpm": {
     "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v0.10.0/flightctl-services-0.10.0-1.el10.aarch64.rpm",
     "sha256": "78c9ab1690f12d26d929b413046d640cd446855526b416386e61bb1955cae913",
@@ -1298,6 +1333,11 @@
     "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.4.1-rc1/flightctl-services-1.4.1.rc1-1.el10.aarch64.rpm",
     "sha256": "a4d34e45e8eb8476b3eedce3516f1ea96a213cbb5723b2af7f5a22aaefa0fb15",
     "size": 4992273
+  },
+  "flightctl-services-1.4.2-1.el10.aarch64.rpm": {
+    "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.4.2/flightctl-services-1.4.2-1.el10.aarch64.rpm",
+    "sha256": "56a8d71317c14cb1f029476e13de404c6439ba0fc1a446a1a67db16a799febe8",
+    "size": 5001084
   },
   "flightctl-telemetry-gateway-0.10.0-1.el10.aarch64.rpm": {
     "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v0.10.0/flightctl-telemetry-gateway-0.10.0-1.el10.aarch64.rpm",
