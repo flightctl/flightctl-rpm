@@ -324,6 +324,11 @@
     "sha256": "f2fb12276b6a4b476929b184754f000b2031aac9f606e3e4e45cb468af7b5816",
     "size": 9037109
   },
+  "flightctl-agent-1.5.0~rc1-1.el9.x86_64.rpm": {
+    "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.5.0-rc1/flightctl-agent-1.5.0.rc1-1.el9.x86_64.rpm",
+    "sha256": "8b2949f8290aee11e9dc409cc1b10b3ebda199bdfbcab5640dab89fe5ece7283",
+    "size": 10369344
+  },
   "flightctl-catalog-collector-1.4.0-1.el9.x86_64.rpm": {
     "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.4.0/flightctl-catalog-collector-1.4.0-1.el9.x86_64.rpm",
     "sha256": "9c7ce5ba8e6912d9111d7c22822385cf9833bf02b71721c14890a65d79b3802d",
@@ -363,6 +368,11 @@
     "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.4.2/flightctl-catalog-collector-1.4.2-1.el9.x86_64.rpm",
     "sha256": "50239540f794efc386b009d3689b5d07a267bc3fce48f1c112f7bbd0a3be1ce1",
     "size": 16228
+  },
+  "flightctl-catalog-collector-1.5.0~rc1-1.el9.x86_64.rpm": {
+    "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.5.0-rc1/flightctl-catalog-collector-1.5.0.rc1-1.el9.x86_64.rpm",
+    "sha256": "03b1f669d359065171b4edb9522ff10cb270f0e6a72b7764244bb58c8e8fb3d5",
+    "size": 16284
   },
   "flightctl-cli-0.10.0-1.el9.x86_64.rpm": {
     "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v0.10.0/flightctl-cli-0.10.0-1.el9.x86_64.rpm",
@@ -689,6 +699,11 @@
     "sha256": "c6cb9f22d5b4cdd250f025559cda20a5c166e0dfcfbf23cb4ade4981250e2294",
     "size": 39839453
   },
+  "flightctl-cli-1.5.0~rc1-1.el9.x86_64.rpm": {
+    "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.5.0-rc1/flightctl-cli-1.5.0.rc1-1.el9.x86_64.rpm",
+    "sha256": "bc85499fcba595298c908e21f11baa03d274b6b94937c5e0fd1335ab32bbd08d",
+    "size": 51037429
+  },
   "flightctl-greenboot-1.3.0-1.el9.x86_64.rpm": {
     "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.3.0/flightctl-greenboot-1.3.0-1.el9.x86_64.rpm",
     "sha256": "cbd58e3615cdd3c51e34898e37b948b23fb68ba92eeb2317294dafd3ea7222a0",
@@ -778,6 +793,11 @@
     "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.4.2/flightctl-greenboot-1.4.2-1.el9.x86_64.rpm",
     "sha256": "204c7b8cc6c3db142bfe6a3b991504e7f50db6939cb63740edea9ed080d0318d",
     "size": 14347
+  },
+  "flightctl-greenboot-1.5.0~rc1-1.el9.x86_64.rpm": {
+    "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.5.0-rc1/flightctl-greenboot-1.5.0.rc1-1.el9.x86_64.rpm",
+    "sha256": "bccd0612961dd23de199833f7ec54afc2285e6a33febf61ed191695747762ed8",
+    "size": 14406
   },
   "flightctl-observability-0.10.0-1.el9.x86_64.rpm": {
     "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v0.10.0/flightctl-observability-0.10.0-1.el9.x86_64.rpm",
@@ -1069,6 +1089,11 @@
     "sha256": "7285c3a12d2e700f9393fdfec70eac977f84a77e959d0392774f5dba7796fc44",
     "size": 22898
   },
+  "flightctl-observability-1.5.0~rc1-1.el9.x86_64.rpm": {
+    "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.5.0-rc1/flightctl-observability-1.5.0.rc1-1.el9.x86_64.rpm",
+    "sha256": "adf7b07ea5781de9f2e00c98f5722d850b3913778baaac7129033a00c4ab4053",
+    "size": 22971
+  },
   "flightctl-onboarding-1.3.0-1.el9.noarch.rpm": {
     "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.3.0/flightctl-onboarding-1.3.0-1.el9.noarch.rpm",
     "sha256": "bea9af8ee1f972d59b39a524d632d7792c73f03ae930f290f87a492c629c1a50",
@@ -1153,6 +1178,11 @@
     "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.4.2/flightctl-onboarding-1.4.2-1.el9.noarch.rpm",
     "sha256": "7ab27744698f54e76c5e6251f7d6f6097b12c73879dfa26900d129ded885f72c",
     "size": 462924
+  },
+  "flightctl-onboarding-1.5.0~rc1-1.el9.noarch.rpm": {
+    "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.5.0-rc1/flightctl-onboarding-1.5.0.rc1-1.el9.noarch.rpm",
+    "sha256": "0d044d8159f8ccc19b5c42caa4f187c4641e1a3d441410de53c74d103a7b4a91",
+    "size": 462931
   },
   "flightctl-otel-collector-0.9.3-1.1.el9.x86_64.rpm": {
     "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v0.9.3/flightctl-otel-collector-0.9.3-1.1.el9.x86_64.rpm",
@@ -1459,6 +1489,11 @@
     "sha256": "10a58c4fd19702e7dcf600ee38d3e190b110c9a071c6b931af97a576592c16a0",
     "size": 23139
   },
+  "flightctl-selinux-1.5.0~rc1-1.el9.noarch.rpm": {
+    "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.5.0-rc1/flightctl-selinux-1.5.0.rc1-1.el9.noarch.rpm",
+    "sha256": "e117323f34dc353c73a70c5a1359c7aeb8d2e0171627b8df41354d696a97efdb",
+    "size": 23151
+  },
   "flightctl-services-0.10.0-1.el9.x86_64.rpm": {
     "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v0.10.0/flightctl-services-0.10.0-1.el9.x86_64.rpm",
     "sha256": "75868d5463ef26b13f927dac4f21bd92613c5d0613c28dccdbf22c237de93c57",
@@ -1748,6 +1783,11 @@
     "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.4.2/flightctl-services-1.4.2-1.el9.x86_64.rpm",
     "sha256": "2a1e91ca98cdde92d90b8e5da613addf47d9a62541e53e9120d0ee1a3146ce50",
     "size": 5638860
+  },
+  "flightctl-services-1.5.0~rc1-1.el9.x86_64.rpm": {
+    "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v1.5.0-rc1/flightctl-services-1.5.0.rc1-1.el9.x86_64.rpm",
+    "sha256": "17216e7f88de7c88214030faf82a62094fecaf4d3e610b687123ec0af8259caa",
+    "size": 7088811
   },
   "flightctl-telemetry-gateway-0.10.0-1.el9.x86_64.rpm": {
     "href": "https://github.com/flightctl/flightctl-rpm/releases/download/v0.10.0/flightctl-telemetry-gateway-0.10.0-1.el9.x86_64.rpm",
